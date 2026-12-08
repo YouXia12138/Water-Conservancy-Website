@@ -1,0 +1,62 @@
+[
+  {
+    "page": "index.html",
+    "register": "brand",
+    "A": "teal + terracotta(clay) + amber",
+    "B": "serif900 / sans400",
+    "C": "image-hero(LiBing) + journey-spine",
+    "D": "flowing-water-spine(vertical flow shimmer + 2-layer counter waves) + scrollspy + IO-fade",
+    "E": "water-culture exploration",
+    "SOUL": 8,
+    "SPECTACLE": 5,
+    "DENSITY": 6,
+    "built": "2026-10-31",
+    "iter": "v3: 水脉改为真正流动的河水—竖直流光渐变水体 + 水线双层反向起伏波浪; 修复减弱动效下主线消失"
+  },
+  {
+    "page": "history.html",
+    "register": "brand",
+    "kind": "L1 list",
+    "A": "steel-blue + seal-red(朱红印章) + paper(宣纸)",
+    "B": "serif900 / sans400",
+    "C": "banner + horizontal-time-ruler(scrollspy) + full-width chronicle chapters",
+    "D": "IO-fade + ruler scrollspy + click-jump",
+    "built": "2026-10-31",
+    "iter": "v2: 时间线事件当主角 — 去掉竖向细线/筛选chip，改横向时间尺度尺(istanbul尺+指针 scrollspy+点击跳转) + 每个事件全宽纪事章(巨号年份+朱红印章+史册画卷)；刻意横向、史册/印章材质，区别于首页纵向水脉流水线"
+  },
+  {
+    "page": "history.html",
+    "register": "brand",
+    "kind": "L1 list",
+    "A": "steel-blue + seal-red(朱红印章) + paper(宣纸)",
+    "B": "serif900 / sans400",
+    "C": "banner + horizontal-time-ruler(scrollspy) + full-width chronicle chapters",
+    "D": "IO-fade + ruler scrollspy + precise click-jump(避开双层sticky) + glyph parallax",
+    "built": "2026-10-31",
+    "iter": "v4: 刻度指针与跳转/高亮严格对齐——旧指针按整个列表滚动进度线性算，与等距刻度坐标系不同导致点击后指针不落格；改为读取每个刻度精确位置，指针在相邻刻度间插值，且 跳转落点 + 当前站高亮 + 指针 共用同一条参考线(off+8)；点击跳到纪事章顶部落在参考线上，指针恰好压住对应刻度；指针加 translateX(-50%) 与刻度圆心重合"
+  },
+  {
+    "page": "history-detail.html",
+    "register": "brand",
+    "kind": "L2 detail",
+    "A": "teel+amber",
+    "C": "article-hero+keyfacts+related",
+    "D": "static",
+    "built": "2026-10-31",
+    "note": "都江堰详情样例：图文长文+关键数据条+相关阅读"
+  },
+  {
+    "page": "history.html",
+    "register": "brand",
+    "kind": "L1 list",
+    "built": "2026-10-31",
+    "iter": "v5: 方向二——前3站(大禹/都江堰/大运河)史册画卷替换为真实年代主题生成图(岩画/战国漆器/宋代界画)，纯Python裁掉AI水印，加左侧深蓝渐变遮罩盖住AI乱码并增强纵深；其余4站仍为CSS渐变版画卷"
+  },
+  {
+    "page": "history.html",
+    "register": "brand",
+    "kind": "L1 list",
+    "built": "2026-10-31",
+    "iter": "v6: 七站史册画卷全部替换为真实年代主题生成图(大禹=岩画壁画/都江堰=战国漆器/灵渠=秦代帛画/大运河=宋代界画/郭守敬=元代水墨天文/潘季驯=明代河防图/近现代=现代工程蓝图感)，全部 strict no-text/no-watermark；纯Python裁掉右下角AI生成水印(右10%底10%)，核验7张均无文字无水印；遮罩由重左暗(92%)降为极轻边缘晕影(20%)让画面完整呈现；清理15张带日期原始图与2张中断写实图"
+  }
+]
